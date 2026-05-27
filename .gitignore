@@ -1,0 +1,26 @@
+# Ignore everything by default.
+/*
+
+# Keep repository metadata and key root files.
+!/.gitignore
+!/README.md
+!/databricks.yml
+!/main.py
+!/pyproject.toml
+!/requirements.txt
+
+# Keep source code and project assets.
+!/src/
+!/src/**
+!/scripts/
+!/scripts/**
+!/tests/
+!/tests/**
+!/docs/
+!/docs/**
+!/notebooks/
+!/notebooks/**
+
+# Keep all data files.
+!/data/
+!/data/**
